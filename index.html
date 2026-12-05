@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCAN-IT · Smart In-Store QR Shopping &amp; Self-Checkout</title>
+  <meta name="description" content="Android app for shoppers to scan product QR codes, check in-store stock availability, and complete digital payments." />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --bg: #f3f7ff;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #dbe6fb;
+      --accent: #1d4ed8;
+      --accent-soft: #dbeafe;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(180deg, #e0ecff 0%, var(--bg) 45%, #ffffff 100%);
+      color: var(--ink);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 64rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; padding-bottom: 2rem;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.625rem; font-weight: 700; text-decoration: none; color: inherit; }
+    .back {
+      display: inline-flex; align-items: center; gap: 0.375rem;
+      padding: 0.5rem 1rem; border-radius: 999px; border: 1px solid var(--line);
+      background: var(--card); color: var(--ink); text-decoration: none; font-size: 0.875rem; font-weight: 500;
+    }
+    .back:hover { border-color: var(--accent); color: var(--accent); }
+    .hero { padding: 2rem 0 2.5rem; }
+    .badge {
+      display: inline-block; padding: 0.25rem 0.75rem; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); font-size: 0.8125rem; font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 1rem; }
+    .lead { font-size: 1.125rem; color: var(--muted); max-width: 42rem; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem; margin-top: 2.5rem;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.5rem;
+    }
+    .card h2 { font-size: 1.125rem; margin-bottom: 0.5rem; color: var(--ink); }
+    .card p { font-size: 0.95rem; color: var(--muted); }
+    .stack {
+      margin-top: 2.5rem; padding: 1.5rem; border-radius: 16px;
+      background: var(--card); border: 1px solid var(--line);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; }
+    .chips li {
+      padding: 0.25rem 0.75rem; border-radius: 999px; background: var(--bg);
+      border: 1px solid var(--line); font-size: 0.875rem; color: var(--muted);
+    }
+    footer { margin-top: 3rem; color: var(--muted); font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="#top" class="brand">
+        <img src="./favicon.svg" alt="" width="28" height="28" />
+        <span>SCAN-IT</span>
+      </a>
+      <a href="https://harshchaklaseeya.github.io/" class="back">← Back to Portfolio</a>
+    </header>
+
+    <main id="top" class="hero">
+      <span class="badge">B.E. Final Year Project · Android</span>
+      <h1>Scan QR codes, check stock, and self-checkout in-store.</h1>
+      <p class="lead">
+        SCAN-IT is a smart shopping Android application that streamlines retail discovery by letting
+        shoppers scan product QR codes for compatibility, real-time stock checks, and instant digital payments.
+      </p>
+
+      <section class="grid" aria-label="Key Features">
+        <article class="card">
+          <h2>Instant QR Product Scanning</h2>
+          <p>Scan any shelf or product QR code to view specifications, compatibility notes, and pricing immediately.</p>
+        </article>
+        <article class="card">
+          <h2>Real-Time Stock Availability</h2>
+          <p>Check live in-store inventory and variant availability without waiting for store assistance.</p>
+        </article>
+        <article class="card">
+          <h2>Integrated Digital Checkout</h2>
+          <p>Skip checkout queues with built-in cart management and online payment processing.</p>
+        </article>
+      </section>
+
+      <section class="stack">
+        <div>
+          <strong>Tech Stack</strong>
+          <p style="color: var(--muted); font-size: 0.9rem;">Native Android application built by Harsh Chaklasiya</p>
+        </div>
+        <ul class="chips">
+          <li>Android</li>
+          <li>Java</li>
+          <li>QR Scanning</li>
+          <li>Payments</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>© 2026 Harsh Chaklasiya · SCAN-IT</footer>
+  </div>
+</body>
+</html>
